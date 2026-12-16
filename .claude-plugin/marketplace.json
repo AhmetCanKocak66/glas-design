@@ -1,0 +1,5 @@
+{
+  "name": "glas-design",
+  "owner": { "name": "AhmetCanKocak66" },
+  "plugins": [{ "name": "glas-design", "source": "./" }]
+}
