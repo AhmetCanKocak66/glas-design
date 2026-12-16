@@ -1,0 +1,62 @@
+/* ==UserStyle==
+@name           Claude – Nacht (Glas-Design)
+@namespace      github.com/AhmetCanKocak66/glas-design
+@version        1.0.0
+@description    Bordeaux-Töne mit glühender Koralle für claude.ai – passend zum Glas-Design „Nacht“ der Code-Sitzungen.
+@author         AhmetCanKocak66
+@license        UNLICENSED
+==/UserStyle== */
+
+@-moz-document domain("claude.ai") {
+  /* Farben als HSL-Bausteine, so wie claude.ai sie selbst verwendet.
+     Gilt im hellen und im dunklen Modus; am besten in Claude „Dunkel“ einstellen. */
+  :root, html, html[data-mode], html[data-theme], body {
+    color-scheme: dark !important;
+
+    /* Flächen: 000 = Karten und Eingabefeld, 100 = Seite, 200-500 = Seitenleiste und Tiefe */
+    --bg-000: 354 28% 15% !important;
+    --bg-100: 353 30% 12% !important;
+    --bg-200: 356 32% 10% !important;
+    --bg-300: 356 32% 8% !important;
+    --bg-400: 356 34% 6% !important;
+    --bg-500: 356 34% 5% !important;
+
+    /* Schrift: hell und warm */
+    --text-000: 15 71% 95% !important;
+    --text-100: 15 71% 95% !important;
+    --text-200: 13 35% 81% !important;
+    --text-300: 13 35% 81% !important;
+    --text-400: 13 22% 68% !important;
+    --text-500: 13 22% 68% !important;
+
+    /* Linien: zarter Korall-Schimmer */
+    --border-100: 12 40% 75% !important;
+    --border-200: 12 40% 75% !important;
+    --border-300: 12 40% 75% !important;
+    --border-400: 12 40% 75% !important;
+
+    /* Akzent: glühende Koralle */
+    --accent-main-000: 11 100% 72% !important;
+    --accent-main-100: 11 100% 68% !important;
+    --accent-main-200: 9 61% 47% !important;
+    --accent-main-900: 9 61% 20% !important;
+    --accent-brand: 11 100% 68% !important;
+    --accent-secondary-000: 11 100% 72% !important;
+    --accent-secondary-100: 11 100% 68% !important;
+    --accent-secondary-200: 9 61% 47% !important;
+    --oncolor-100: 0 0% 100% !important;
+  }
+
+  /* Weicher Bordeaux-Verlauf mit Korall-Glühen hinter allem */
+  body {
+    background:
+      radial-gradient(60vw 50vh at 12% 15%, hsl(5 60% 30% / 0.45), transparent 70%),
+      radial-gradient(50vw 45vh at 90% 90%, hsl(11 100% 68% / 0.18), transparent 70%),
+      radial-gradient(55vw 50vh at 85% 10%, hsl(350 55% 22% / 0.5), transparent 70%),
+      hsl(356 32% 8%) !important;
+    background-attachment: fixed !important;
+  }
+
+  /* Textauswahl in Koralle */
+  ::selection { background: hsl(11 100% 68% / 0.35) !important; }
+}
